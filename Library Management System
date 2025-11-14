@@ -1,0 +1,501 @@
+SUBMITTED BY: Hriday Kataria SUBMITTED TO:
+NAME: Hriday Kataria
+UID:25BAI10046
+SECTION/GROUP:220/A
+DATE:
+LOGICAL THINKING AND
+PROBLEM SOLVING
+PROJECT REPORT
+TOPIC:
+Library Management system
+Certificate
+This is to certify that Hriday kataria, bearing UID:25BAI10046,a
+student of Chandigarh University, has successfully completed the
+Bank Management System project as part of the coursework
+requirements for the first semester.
+This project has been carried out under the guidance of
+and is a genuine work done by the
+student.
+The project demonstrates the implementation of file handling,
+structures, and functions in C to develop a simple yet efficient banking
+system capable of creating, modifying, deleting, and managing user
+accounts.
+Signature of the Student
+Signature of the Guide/Teacher
+Department of Computer Science and Engineering
+Chandigarh University
+Acknowledgment
+I would like to express my sincere gratitude to my guide
+for their invaluable guidance,
+support, and encouragement throughout the completion of this
+project.
+I am also thankful to Chandigarh University for providing me
+with the platform and resources to apply my learning in a practical
+way. This project, Bank Management System, has helped me gain
+deeper insight into the concepts of C programming, file handling,
+and structured programming.
+Finally, I would like to thank my classmates, family, and friends
+for their motivation and assistance during the development of this
+project.
+Name:
+UID:
+Chandigarh University
+2. Objective
+The main objective of this project is to design and implement a simple yet
+efficient Bank Management System using the C programming
+language.
+The system is aimed at automating day-to-day banking activities such as
+creating and managing customer accounts, depositing and withdrawing
+funds, modifying account details, and deleting accounts.
+This project provides a clear understanding of:
+• File handling in C
+• Data structures (particularly structures)
+• Modular programming using functions
+• Password-based user authentication
+The goal is to simulate a basic bank environment where multiple customer
+accounts can be created, managed, and updated efficiently while ensuring
+data persistence and integrity.
+3. Introduction
+The Bank Management System is a console-based application developed
+in the C programming language that enables users to perform essential
+banking operations through a menu-driven interface.
+In the traditional banking system, maintaining account records manually is
+both time-consuming and prone to errors. This program solves that issue
+by storing all data digitally in a binary file named bank.dat, ensuring
+safety, accuracy, and ease of access.
+The project follows a modular design, where each functionality (like
+deposit, withdrawal, account creation, etc.) is implemented as a separate
+function, making the program easy to maintain and expand.
+This system is suitable for small-scale banking simulations or academic
+purposes to demonstrate knowledge of programming concepts.
+4. Problem Statement
+Manual banking systems are inefficient and error-prone. Managing data
+like account balances, transactions, and customer details manually can lead
+to issues such as data loss, duplication, or unauthorized access.
+Therefore, the Bank Management System was developed to:
+• Automate repetitive banking tasks
+• Securely manage customer account data
+• Provide password-protected transactions
+• Maintain records using permanent file storage
+• Offer a user-friendly, text-based interface
+5. System Overview
+The system performs all the major operations that a basic bank
+management system requires:
+1. Account Creation: Create a new account with account
+number, name, initial balance, and password.
+2. Display Accounts: View all customer accounts with account
+number, name, and balance.
+3. Search Account: Find a specific account using the account number.
+4. Deposit: Add funds to a customer’s account securely.
+5. Withdraw: Withdraw funds after verifying balance and password.
+6. Modify Account: Update customer details or password.
+7. Delete Account: Remove an account permanently.
+8. Exit: Close the program safely.
+6. Software and Hardware Requirements
+Software Requirements
+Component Specification
+Programming Language C
+Compiler GCC / Turbo C / Dev C++ / Code::Blocks
+Operating System Windows / Linux / macOS
+Text Editor VS Code, Code::Blocks, or Turbo C IDE
+Hardware Requirements
+Component Specification
+Processor Intel or AMD (1 GHz or faster)
+RAM 2 GB minimum
+Hard Disk 100 MB free space
+Display 1024x768 or higher resolution
+Input Devices Keyboard (for text input)
+7. System Design
+The design of the system follows a structured programming approach.
+All functions operate on a central data structure — the struct
+Account — and use file operations to read and write data.
+Data Flow
+1. User selects an operation from the menu.
+2. The corresponding function executes.
+3. The program reads/writes to bank.dat.
+4. Output is displayed to the user.
+8. Data Structure Used
+Explanation of Fields
+Field Data Type Description
+accNo int Unique Account Number
+name char[50] Account Holder’s Name
+balance float Current Balance in Account
+password char[20] Password for Account Authentication
+9. Modules and Their Description
+Module Name Description
+1. Account Creation Creates a new account and stores details in bank.dat.
+2. Display All Accounts Displays all accounts in a tabular format.
+3. Search Account Searches for a specific account number and shows details.
+4. Deposit Money Deposits funds after verifying the password.
+5. Withdraw Money Withdraws funds with balance and password checks.
+6. Modify Account Updates name, balance, and password.
+7. Delete Account Deletes account record safely from file.
+10. Algorithm and Flow of Major Functions
+(a) Create Account
+1. Input account number, name, balance, password.
+2. Check if account already exists using accountExists().
+3. If not, append the new record to bank.dat.
+4. Display success message.
+(b) Deposit Money
+1. Ask user for account number and deposit amount.
+2. Verify password.
+3. If valid, add amount to balance.
+4. Update file record using updateAccount().
+5. Display new balance.
+(c) Withdraw Money
+1. Ask for account number and withdrawal amount.
+2. Verify password and check sufficient balance.
+3. Deduct amount and update file.
+4. Display updated balance.
+(d) Modify Account
+1. Ask for account number and password.
+2. Update name, balance, and password.
+3. Save changes back to file.
+(e) Delete Account
+1. Input account number and password.
+2. Mark account as deleted by setting accNo = -1.
+3. Rewrite the file without deleted records.
+11. File Handling
+The entire system’s data is stored persistently in a binary file named
+bank.dat.
+The following file handling functions are used:
+Function Purpose
+fopen() Opens file in read/write/append mode
+fread() Reads records from file
+fwrite(
+) Writes data into file
+fclose(
+) Closes file
+remove(
+) Deletes the existing file
+rename(
+)
+Renames a temporary file to main file after
+modification
+Using a binary file ensures that data is not human-readable and remains
+more secure.
+12. Program Flowchart
+13. Sample Input and Output
+Input Example
+Output Example
+14. Advantages
+1. Simple, easy-to-understand interface.
+2. Secure password protection for each account.
+3. Data is stored permanently using binary files.
+4. Fully menu-driven program.
+5. Efficient and modular design for easy maintenance.
+15. Limitations
+1. No encryption for passwords.
+2. Console-based interface (no GUI).
+3. No support for concurrent multi-user access.
+4. No transaction history maintained.
+5. Limited input validation and error handling.
+16. Future Enhancements
+1. Integrate database (MySQL or SQLite) for scalability.
+2. Add a GUI using C++ or Python (Qt/Tkinter).
+3. Include transaction history for each account.
+4. Encrypt passwords for enhanced security.
+5. Provide login-based multi-user access.
+6. Add interest and loan calculation features.
+17. Conclusion
+This project demonstrates a practical implementation of a Bank
+Management System using the C programming language.
+It successfully incorporates file handling, structures, and functions to
+simulate basic banking operations in a secure and efficient way.
+Through this project, concepts of data storage, modular programming,
+and structured logic flow were effectively applied to a real-world
+problem.
+The system can be further expanded into a full-fledged banking application
+with added features and database integration.
+18. References
+1. Programming in ANSI C — E. Balagurusamy
+2. Let Us C — Yashavant Kanetkar
+3. https://www.geeksforgeeks.org/c-programming-language/
+4. https://www.tutorialspoint.com/cprogramming/
+19. Github link to see the working of the code and
+project :
+20. CODE USED IN THE PROJECT:
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+struct Account {
+int accNo;
+char name[50];
+float balance;
+char password[20];
+};
+const char *DATAFILE = "bank.dat";
+float g_amount; // global variable to pass deposit/withdraw amount
+// Function declarations
+void createAccount();
+void displayAll();
+void searchAccount();
+void depositMoney();
+void withdrawMoney();
+void modifyAccount();
+void deleteAccount();
+int accountExists(int accNo);
+int updateAccount(int accNo, void (*modify)(struct Account *));
+void depositHelper(struct Account *a);
+void withdrawHelper(struct Account *a);
+void modifyHelper(struct Account *a);
+void deleteHelper(struct Account *a);
+// Helper function to print a line
+void printLine(char ch, int len) {
+for (int i = 0; i < len; i++) putchar(ch);
+putchar('\n');
+}
+// Main function
+int main() {
+int choice;
+while (1) {
+printLine('=', 50);
+printf(" BANK MANAGEMENT SYSTEM\n");
+printLine('=', 50);
+printf("1. Create New Account\n");
+printf("2. Display All Accounts\n");
+printf("3. Search Account by Number\n");
+printf("4. Deposit Money\n");
+printf("5. Withdraw Money\n");
+printf("6. Modify Account\n");
+printf("7. Delete Account\n");
+printf("8. Exit\n");
+printLine('-', 50);
+printf("Enter your choice: ");
+if (scanf("%d", &choice) != 1) {
+while (getchar() != '\n'); // clear invalid input
+continue;
+}
+switch (choice) {
+case 1: createAccount(); break;
+case 2: displayAll(); break;
+case 3: searchAccount(); break;
+case 4: depositMoney(); break;
+case 5: withdrawMoney(); break;
+case 6: modifyAccount(); break;
+case 7: deleteAccount(); break;
+case 8: printf("Thank you for using the system!\n"); exit(0);
+default: printf("Invalid choice! Please try again.\n");
+}
+}
+return 0;
+}
+//
+// Check if account exists
+//
+int accountExists(int accNo) {
+struct Account a;
+FILE *fp = fopen(DATAFILE, "rb");
+if (!fp) return 0;
+while (fread(&a, sizeof(a), 1, fp) == 1) {
+if (a.accNo == accNo) {
+fclose(fp);
+return 1;
+}
+}
+fclose(fp);
+return 0;
+}
+//
+// Update account using helper
+//
+int updateAccount(int accNo, void (*modify)(struct Account *)) {
+struct Account a;
+int found = 0;
+FILE *fp = fopen(DATAFILE, "rb");
+FILE *fpTemp = fopen("temp.dat",
+"wb"); if (!fp || !fpTemp) {
+if (fp) fclose(fp);
+if (fpTemp) fclose(fpTemp);
+return 0;
+}
+while (fread(&a, sizeof(a), 1, fp) == 1) {
+if (a.accNo == accNo) {
+modify(&a);
+found = 1;
+}
+if (a.accNo != -1) fwrite(&a, sizeof(a), 1, fpTemp);
+}
+fclose(fp);
+fclose(fpTemp);
+remove(DATAFILE)
+;
+rename("temp.dat", DATAFILE);
+return found;
+}
+//
+// CREATE ACCOUNT
+//
+void createAccount() {
+struct Account a;
+printf("\nEnter Account Number: ");
+scanf("%d", &a.accNo);
+if (accountExists(a.accNo)) {
+printf("Account already exists!\n");
+return;
+}
+while (getchar() != '\n');
+printf("Enter Name: ");
+fgets(a.name, sizeof(a.name), stdin);
+a.name[strcspn(a.name, "\n")] = '\0';
+printf("Enter Initial Balance: ");
+scanf("%f", &a.balance);
+while (getchar() != '\n');
+printf("Set Password: ");
+fgets(a.password, sizeof(a.password), stdin);
+a.password[strcspn(a.password, "\n")] = '\0';
+FILE *fp = fopen(DATAFILE, "ab");
+if (!fp) { printf("Error writing file\n"); return; }
+fwrite(&a, sizeof(a), 1, fp);
+fclose(fp);
+printf("Account created successfully!\n");
+}
+//
+// DISPLAY ALL ACCOUNTS
+//
+void displayAll() {
+struct Account a;
+FILE *fp = fopen(DATAFILE, "rb");
+if (!fp) { printf("No records found!\n"); return; }
+printLine('=', 70);
+printf("| %-10s | %-30s | %-15s |\n", "Acc Number", "Name", "Balance");
+printLine('=', 70);
+while (fread(&a, sizeof(a), 1, fp) == 1) {
+printf("| %-10d | %-30s | %-15.2f |\n", a.accNo, a.name, a.balance);
+}
+printLine('=', 70);
+fclose(fp);
+}
+//
+// SEARCH ACCOUNT
+//
+void searchAccount() {
+int num;
+struct Account a;
+int found = 0;
+printf("Enter account number: ");
+scanf("%d", &num);
+FILE *fp = fopen(DATAFILE, "rb");
+if (!fp) { printf("No records found!\n"); return; }
+while (fread(&a, sizeof(a), 1, fp) == 1) {
+if (a.accNo == num) {
+printLine('-', 50);
+printf("Account Number : %d\n", a.accNo);
+printf("Name : %s\n", a.name);
+printf("Balance : %.2f\n", a.balance);
+printLine('-', 50);
+found = 1;
+break;
+}
+}
+if (!found) printf("Account not found!\n");
+fclose(fp);
+}
+//
+// DEPOSIT MONEY
+//
+void depositMoney() {
+int num;
+printf("Enter account number: ");
+scanf("%d", &num);
+printf("Enter amount to deposit: ");
+scanf("%f", &g_amount);
+if (!updateAccount(num, depositHelper)) printf("Account not found!\n");
+}
+// Deposit helper function
+void depositHelper(struct Account *a) {
+char pass[20];
+while (getchar() != '\n');
+printf("Enter password: ");
+fgets(pass, sizeof(pass), stdin);
+pass[strcspn(pass, "\n")] = '\0';
+if (strcmp(pass, a->password) != 0) {
+printf("Wrong password!\n");
+return;
+}
+a->balance += g_amount;
+printf("Deposit successful! New balance: %.2f\n", a->balance);
+}
+//
+// WITHDRAW MONEY
+//
+void withdrawMoney() {
+int num;
+printf("Enter account number: ");
+scanf("%d", &num);
+printf("Enter amount to withdraw: ");
+scanf("%f", &g_amount);
+if (!updateAccount(num, withdrawHelper)) printf("Account not found!\n");
+}
+// Withdraw helper function
+void withdrawHelper(struct Account *a) {
+char pass[20];
+while (getchar() != '\n');
+printf("Enter password: ");
+fgets(pass, sizeof(pass), stdin);
+pass[strcspn(pass, "\n")] = '\0';
+if (strcmp(pass, a->password) != 0) {
+printf("Wrong password!\n");
+return;
+}
+if (g_amount > a->balance) {
+printf("Insufficient balance!\n");
+return;
+}
+a->balance -= g_amount;
+printf("Withdrawal successful! New balance: %.2f\n", a->balance);
+}
+//
+// MODIFY ACCOUNT
+//
+void modifyAccount() {
+int num;
+printf("Enter account number: ");
+scanf("%d", &num);
+if (!updateAccount(num, modifyHelper)) printf("Account not found!\n");
+}
+// Modify helper function
+void modifyHelper(struct Account *a) {
+char pass[20];
+while (getchar() != '\n');
+printf("Enter password: ");
+fgets(pass, sizeof(pass), stdin);
+pass[strcspn(pass, "\n")] = '\0';
+if (strcmp(pass, a->password) != 0) {
+printf("Wrong password!\n");
+return;
+}
+printf("Enter new name: ");
+fgets(a->name, sizeof(a->name), stdin);
+a->name[strcspn(a->name, "\n")] = '\0';
+printf("Enter new balance: ");
+scanf("%f", &a->balance);
+while (getchar() != '\n');
+printf("Enter new password: ");
+fgets(a->password, sizeof(a->password), stdin);
+a->password[strcspn(a->password, "\n")] = '\0';
+printf("Account modified successfully!\n");
+}
+//
+// DELETE ACCOUNT
+//
+void deleteAccount() {
+int num;
+printf("Enter account number: ");
+scanf("%d", &num);
+if (!updateAccount(num, deleteHelper)) printf("Account not found!\n");
+}
+// Delete helper function
+void deleteHelper(struct Account *a) {
+char pass[20];
+while (getchar() != '\n');
+printf("Enter password: ");
+fgets(pass, sizeof(pass), stdin);
+pass[strcspn(pass, "\n")] = '\0';
+if (strcmp(pass, a->password) != 0) {
+printf("Wrong password!\n");
+return;
+}
+a->accNo = -1;
+printf("Account deleted successfully!\n");
+}
